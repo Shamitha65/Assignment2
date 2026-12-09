@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Development Workshop Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box">
+  <h1>Web Development Workshop Registration</h1>
+  <p class="sub">Fill in your details and click Register.</p>
+  <!-- The form sends data to submit.php using the POST method -->
+  <form id="regForm" action="submit.php" method="POST" novalidate>
+    <label>Full Name</label>
+    <input type="text" name="name" id="name">
+    <span class="err" id="e-name"></span>
+
+    <label>Email</label>
+    <input type="email" name="email" id="email">
+    <span class="err" id="e-email"></span>
+
+    <label>Phone (10 digits)</label>
+    <input type="text" name="phone" id="phone" maxlength="10">
+    <span class="err" id="e-phone"></span>
+
+    <label>Date of Birth</label>
+    <input type="date" name="dob" id="dob">
+    <span class="err" id="e-dob"></span>
+
+    <label>Gender</label>
+    <div class="row">
+      <label><input type="radio" name="gender" value="Female"> Female</label>
+      <label><input type="radio" name="gender" value="Male"> Male</label>
+      <label><input type="radio" name="gender" value="Other"> Other</label>
+    </div>
+    <span class="err" id="e-gender"></span>
+
+    <label>College Name</label>
+    <input type="text" name="college" id="college">
+    <span class="err" id="e-college"></span>
+
+    <label>Year of Study</label>
+    <select name="year" id="year">
+      <option value="">-- Select --</option>
+      <option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option>
+    </select>
+    <span class="err" id="e-year"></span>
+
+    <label>Interested Topics</label>
+    <div class="row">
+      <label><input type="checkbox" name="topics[]" value="HTML/CSS"> HTML/CSS</label>
+      <label><input type="checkbox" name="topics[]" value="JavaScript"> JavaScript</label>
+      <label><input type="checkbox" name="topics[]" value="React.js"> React.js</label>
+      <label><input type="checkbox" name="topics[]" value="PHP"> PHP</label>
+    </div>
+    <span class="err" id="e-topics"></span>
+
+    <label>Address</label>
+    <textarea name="address" id="address" rows="3"></textarea>
+    <span class="err" id="e-address"></span>
+
+    <label class="row"><input type="checkbox" name="agree" id="agree" value="yes"> I confirm the details above are correct.</label>
+    <span class="err" id="e-agree"></span>
+
+    <button type="submit">Register</button>
+    <button type="reset" class="grey">Clear</button>
+  </form>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+body{font-family:Arial,sans-serif;background:linear-gradient(135deg,#2f1247,#4a1f6e);margin:0;padding:20px;color:#2a2233}
+.box{max-width:600px;margin:20px auto;background:#fff;border-radius:14px;padding:25px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+h1{color:#4a1f6e;font-size:1.6rem;margin-top:0}
+.sub{color:#666;margin-bottom:10px}
+label{display:block;margin-top:14px;font-weight:bold}
+input[type=text],input[type=email],input[type=date],select,textarea{width:100%;padding:10px;margin-top:5px;border:1px solid #bbb;border-radius:6px;font-size:1rem;box-sizing:border-box}
+input:focus,select:focus,textarea:focus{outline:2px solid #f2a900}
+.row{display:flex;flex-wrap:wrap;gap:6px 18px}
+.row label{font-weight:normal;margin-top:6px}
+.err{color:#c62828;font-size:.85rem;display:block;min-height:1em}
+.bad{border-color:#c62828 !important}
+button{margin-top:20px;background:#f2a900;color:#2f1247;border:none;padding:11px 26px;border-radius:25px;font-size:1rem;font-weight:bold;cursor:pointer}
+button:hover{background:#4a1f6e;color:#fff}
+button.grey{background:#ddd;color:#333;margin-left:8px}
+/* Result page */
+.ok{background:#e8f5e9;color:#1b5e20;padding:12px;border-radius:8px;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin-top:15px}
+th,td{text-align:left;padding:10px;border:1px solid #ddd}
+th{background:#4a1f6e;color:#fff;width:35%}
+.back{display:inline-block;margin-top:18px;background:#f2a900;color:#2f1247;padding:10px 24px;border-radius:25px;text-decoration:none;font-weight:bold}
+.errbox{background:#ffebee;color:#b71c1c;padding:12px;border-radius:8px}
+@media print{.back{display:none}body{background:#fff}}
